@@ -1,0 +1,5 @@
+{
+  "name": "요한계시록 암송 (Revelation Memorizer)",
+  "description": "A web application to help users memorize the Book of Revelation verse by verse, using a progressive, 3-step practice method. Users can practice in different modes and track their progress locally.",
+  "requestFramePermissions": []
+}
