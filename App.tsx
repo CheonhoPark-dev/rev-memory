@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { revelationData } from './data/bibleData';
 import { MemorizationMode, Verse, Chapter, Settings, Range, Progress } from './types';
 import { Header } from './components/Header';
@@ -181,6 +182,8 @@ const App: React.FC = () => {
                     onClose={() => setIsSettingsModalOpen(false)}
                 />
             )}
+            
+            <Analytics />
         </div>
     );
 };
